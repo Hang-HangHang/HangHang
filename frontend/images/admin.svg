@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 盾牌 -->
+  <path d="M32 6 L54 14 L54 34 C54 46, 44 54, 32 58 C20 54, 10 46, 10 34 L10 14 Z" fill="#ffffff" stroke="#d97706" stroke-width="2" stroke-linejoin="round"/>
+  <!-- 星形/对勾 -->
+  <path d="M20 32 L28 40 L44 24" stroke="#f59e0b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- 顶部皇冠小点（管理员意味） -->
+  <circle cx="32" cy="18" r="2" fill="#f59e0b"/>
+</svg>

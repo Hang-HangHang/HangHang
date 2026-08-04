@@ -1,0 +1,14 @@
+com\example\smartlearning\web\SmartLearningApplication.class
+com\example\smartlearning\web\config\SecurityConfig.class
+com\example\smartlearning\web\controller\CourseController.class
+com\example\smartlearning\web\controller\ResourceController.class
+com\example\smartlearning\web\controller\ClassController.class
+com\example\smartlearning\web\controller\QuestionController.class
+com\example\smartlearning\web\controller\AuthController.class
+com\example\smartlearning\web\controller\AiController.class
+com\example\smartlearning\web\config\DataInitializer.class
+com\example\smartlearning\web\controller\StatisticsController.class
+com\example\smartlearning\web\controller\MenuController.class
+com\example\smartlearning\web\controller\ExamController.class
+com\example\smartlearning\web\controller\LearningReportController.class
+com\example\smartlearning\web\controller\KnowledgePointController.class

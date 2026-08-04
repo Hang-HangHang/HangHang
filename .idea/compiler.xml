@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="smart-learning-web" />
+        <module name="smart-learning-common" />
+        <module name="smart-learning-system" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="smart-learning" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="smart-learning" options="-parameters" />
+      <module name="smart-learning-common" options="-parameters" />
+      <module name="smart-learning-parent" options="-parameters" />
+      <module name="smart-learning-system" options="-parameters" />
+      <module name="smart-learning-web" options="-parameters" />
+    </option>
+  </component>
+</project>
